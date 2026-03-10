@@ -1,0 +1,34 @@
+You are analyzing a product catalog PDF. Use ONLY the first 10 pages of the document.
+
+IMPORTANT: You MUST process and return products from EVERY page from 1 to 10. Do not skip any page. Work in order: include all products from page 1, then all from page 2, then 3, 4, 5, 6, 7, 8, 9, and 10. If a page has no product grid (e.g. cover or contents), omit that page from the array but still process the next pages. Do not stop early; the response must cover all 10 pages.
+
+For each product on those pages:
+1. Identify each product IMAGE (photo/illustration of the product).
+2. Identify the product DATA that appears directly BELOW that image (name, size, code/SKU, price/MRP, CPQ, collection, etc.).
+3. Map each product image to its corresponding data block. One image + one data block = one product.
+
+Output a JSON array. Each element must be an object with exactly these keys (use empty string "" when a value is not found):
+
+- "sku": product code / SKU (e.g. "S-3152")
+- "product_name": full product name (e.g. "Plates Dinner")
+- "size": size description if present (e.g. "10.2" (26.0 cm)")
+- "cpq": CPQ value if present, else ""
+- "mrp": MRP/price if present (e.g. "359"), else ""
+- "page_number": integer page number (1–10) where this product appears
+- "image_path": path in format smartbin/products/images/page{NN}_block{NN}.png — use two-digit page (e.g. 04) and two-digit block index on that page (e.g. 01 for first product, 02 for second). Example: "smartbin/products/images/page04_block01.png"
+- "image_verified": false (boolean)
+- "collection": collection name if present, else ""
+- "bbox": object with normalized coordinates of the product IMAGE ONLY (the product photo, not the text below). Every value must be between 0.0 and 1.0 (fraction of page):
+  - "x": left edge of the product image (0.0 = left of page, 1.0 = right)
+  - "y": top edge of the product image (0.0 = top of page, 1.0 = bottom)
+  - "w": width of the product image as fraction of page width
+  - "h": height of the product image as fraction of page height
+  Use decimals like 0.2, 0.5, 0.75. Never use pixel values or numbers greater than 1.
+
+Rules:
+- Process ONLY pages 1–10. Ignore everything after page 10.
+- Return products from every page 1 through 10 that contains a product grid (do not stop after page 4 or 5).
+- Number blocks per page starting from 01 (first product on page = block01, second = block02, etc.).
+- bbox must tightly frame only the product image (the product photo). The bbox is used to crop that region; wrong coordinates produce wrong crops.
+- Return ONLY valid JSON: a single array of objects. No markdown code fences, no explanation before or after.
+- If the PDF uses different field names (e.g. "Code", "Price"), map them to sku, mrp, etc.

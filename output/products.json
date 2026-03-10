@@ -1,0 +1,1192 @@
+[
+  {
+    "sku": "S-3249 / S-3152 / S-3153",
+    "product_name": "Plates",
+    "size": "Buffet 10.75\" (27.3 cm) / Dinner 10.2\" (26.0 cm) / Small 7.5\" (19.0 cm)",
+    "cpq": "",
+    "mrp": "₹ 379/- / ₹ 359/- / ₹ 185/-",
+    "page_number": 4,
+    "image_path": "smartbin/products/images/page04_block01.png",
+    "image_verified": false,
+    "collection": "Dome",
+    "bbox": {
+      "x": 0.198,
+      "y": 125,
+      "w": 0.217,
+      "h": 0.229
+    }
+  },
+  {
+    "sku": "S-3221 / S-3156",
+    "product_name": "Serving Platter",
+    "size": "15 x 4.75\" (38.1 x 12 cm) / 13.6 x 4.3\" (34.5 x 11 cm)",
+    "cpq": "",
+    "mrp": "₹ 450/- / ₹ 350/-",
+    "page_number": 4,
+    "image_path": "smartbin/products/images/page04_block02.png",
+    "image_verified": false,
+    "collection": "Dome",
+    "bbox": {
+      "x": 566,
+      "y": 196,
+      "w": 0.263,
+      "h": 0.082
+    }
+  },
+  {
+    "sku": "S-3224",
+    "product_name": "Rim Soup Plate",
+    "size": "9\" (23 cm)",
+    "cpq": "",
+    "mrp": "₹ 270/-",
+    "page_number": 4,
+    "image_path": "smartbin/products/images/page04_block03.png",
+    "image_verified": false,
+    "collection": "Dome",
+    "bbox": {
+      "x": 113,
+      "y": 353,
+      "w": 0.183,
+      "h": 0.188
+    }
+  },
+  {
+    "sku": "S-3209",
+    "product_name": "Serving Bowl with Lid",
+    "size": "6.3\" (16 cm)",
+    "cpq": "",
+    "mrp": "₹ 465/-",
+    "page_number": 4,
+    "image_path": "smartbin/products/images/page04_block04.png",
+    "image_verified": false,
+    "collection": "Dome",
+    "bbox": {
+      "x": 401,
+      "y": 405,
+      "w": 0.15,
+      "h": 0.111
+    }
+  },
+  {
+    "sku": "S-3222 / S-3155 / S-3154",
+    "product_name": "Bowls",
+    "size": "Cereal 5\" (12.7 cm) / Soup 4\" (10.0 cm) / Veg 3.5\" (9.0 cm)",
+    "cpq": "",
+    "mrp": "₹ 180/- / ₹ 140/- / ₹ 125/-",
+    "page_number": 4,
+    "image_path": "smartbin/products/images/page04_block05.png",
+    "image_verified": false,
+    "collection": "Dome",
+    "bbox": {
+      "x": 713,
+      "y": 420,
+      "w": 0.119,
+      "h": 0.082
+    }
+  },
+  {
+    "sku": "S-3063, H-2290, S-3064, H-2291",
+    "product_name": "Plates",
+    "size": "Buffet 11\" (28 cm), Dinner 10.2\" (26 cm), Medium 8.7\" (22 cm), Small 7.25\" (18 cm)",
+    "cpq": "",
+    "mrp": "385/-, 355/-, 225/-, 193/-",
+    "page_number": 5,
+    "image_path": "smartbin/products/images/page05_block01.png",
+    "image_verified": false,
+    "collection": "Canadian",
+    "bbox": {
+      "x": 0.205,
+      "y": 560,
+      "w": 0.2,
+      "h": 0.2
+    }
+  },
+  {
+    "sku": "H-2227",
+    "product_name": "Serving Platter",
+    "size": "14 x 11\" (35.5 x 28 cm)",
+    "cpq": "",
+    "mrp": "1,396/-",
+    "page_number": 5,
+    "image_path": "smartbin/products/images/page05_block02.png",
+    "image_verified": false,
+    "collection": "Canadian",
+    "bbox": {
+      "x": 0.555,
+      "y": 0.559,
+      "w": 0.255,
+      "h": 0.211
+    }
+  },
+  {
+    "sku": "S-3066",
+    "product_name": "Serving Bowl",
+    "size": "7.5\" (19 cm)",
+    "cpq": "",
+    "mrp": "415/-",
+    "page_number": 5,
+    "image_path": "smartbin/products/images/page05_block03.png",
+    "image_verified": false,
+    "collection": "Canadian",
+    "bbox": {
+      "x": 0.219,
+      "y": 0.835,
+      "w": 0.207,
+      "h": 0.117
+    }
+  },
+  {
+    "sku": "S-3065, S-3128",
+    "product_name": "Bowls",
+    "size": "Soup 4.7\" (12 cm), Veg 3.75\" (9.5 cm)",
+    "cpq": "",
+    "mrp": "215/-, 135/-",
+    "page_number": 5,
+    "image_path": "smartbin/products/images/page05_block04.png",
+    "image_verified": false,
+    "collection": "Canadian",
+    "bbox": {
+      "x": 0.589,
+      "y": 0.843,
+      "w": 0.198,
+      "h": 0.106
+    }
+  },
+  {
+    "sku": "R-0101",
+    "product_name": "Plates Buffet",
+    "size": "12.5\" (32 cm)",
+    "cpq": "",
+    "mrp": "284/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block01.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.117,
+      "y": 88.0,
+      "w": 0.147,
+      "h": 0.147
+    }
+  },
+  {
+    "sku": "R-0102",
+    "product_name": "Plates Dinner",
+    "size": "11\" (28 cm)",
+    "cpq": "",
+    "mrp": "238/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block02.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.334,
+      "y": 116.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "S-2831",
+    "product_name": "Plates Dinner",
+    "size": "10\" (25 cm)",
+    "cpq": "",
+    "mrp": "227/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block03.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.334,
+      "y": 116.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0103",
+    "product_name": "Plates Medium",
+    "size": "9\" (23 cm)",
+    "cpq": "",
+    "mrp": "199/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block04.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.334,
+      "y": 116.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0104",
+    "product_name": "Plates Small",
+    "size": "7.5\" (19 cm)",
+    "cpq": "",
+    "mrp": "143/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block05.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.334,
+      "y": 116.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "S-2830",
+    "product_name": "Plates Dessert",
+    "size": "6.3\" (16 cm)",
+    "cpq": "",
+    "mrp": "109/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block06.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.334,
+      "y": 116.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "S-3117",
+    "product_name": "Rim Soup Plates",
+    "size": "11\" (28 cm)",
+    "cpq": "",
+    "mrp": "285/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block07.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 105.0,
+      "w": 0.146,
+      "h": 0.146
+    }
+  },
+  {
+    "sku": "G-2405",
+    "product_name": "Rim Soup Plates",
+    "size": "10\" (25 cm)",
+    "cpq": "",
+    "mrp": "230/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block08.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 105.0,
+      "w": 0.146,
+      "h": 0.146
+    }
+  },
+  {
+    "sku": "R-0120",
+    "product_name": "Rim Soup Plates",
+    "size": "9\" (23 cm)",
+    "cpq": "",
+    "mrp": "207/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block09.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 105.0,
+      "w": 0.146,
+      "h": 0.146
+    }
+  },
+  {
+    "sku": "S-2957",
+    "product_name": "Rim Soup Plates",
+    "size": "7.75\" (19.7 cm)",
+    "cpq": "",
+    "mrp": "138/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block10.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 105.0,
+      "w": 0.146,
+      "h": 0.146
+    }
+  },
+  {
+    "sku": "S-2863",
+    "product_name": "Rim Soup Plates",
+    "size": "6.5\" (16 cm)",
+    "cpq": "",
+    "mrp": "110/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block11.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 105.0,
+      "w": 0.146,
+      "h": 0.146
+    }
+  },
+  {
+    "sku": "H-2204",
+    "product_name": "Straight Katori",
+    "size": "3.7\" (8.5cm) 4.7 oz",
+    "cpq": "",
+    "mrp": "69/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block12.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.852,
+      "y": 128.0,
+      "w": 0.106,
+      "h": 0.106
+    }
+  },
+  {
+    "sku": "H-2203",
+    "product_name": "Straight Katori",
+    "size": "3\" (7.5cm) 3.7 oz",
+    "cpq": "",
+    "mrp": "58/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block13.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.852,
+      "y": 128.0,
+      "w": 0.106,
+      "h": 0.106
+    }
+  },
+  {
+    "sku": "S-3229",
+    "product_name": "Bowls Soup",
+    "size": "6\" (15.2 cm)",
+    "cpq": "",
+    "mrp": "150/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block14.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.155,
+      "y": 361.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0108",
+    "product_name": "Bowls Soup",
+    "size": "4.5\" (11.5 cm)",
+    "cpq": "",
+    "mrp": "98/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block15.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.155,
+      "y": 361.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0107",
+    "product_name": "Bowls Veg",
+    "size": "4.2\" (10.5 cm)",
+    "cpq": "",
+    "mrp": "87/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block16.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.155,
+      "y": 361.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0106",
+    "product_name": "Bowls Katori",
+    "size": "3.7\" (9.5 cm)",
+    "cpq": "",
+    "mrp": "75/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block17.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.155,
+      "y": 361.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0105",
+    "product_name": "Bowls Mini",
+    "size": "3.2\" (8.0 cm)",
+    "cpq": "",
+    "mrp": "58/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block18.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.155,
+      "y": 361.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "S-2513",
+    "product_name": "Bowls Chutney",
+    "size": "2.75\" (7.0 cm)",
+    "cpq": "",
+    "mrp": "39/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block19.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.155,
+      "y": 361.0,
+      "w": 0.126,
+      "h": 0.126
+    }
+  },
+  {
+    "sku": "R-0116",
+    "product_name": "Serving Bowls",
+    "size": "9.75\" (25 cm) 64.2 oz",
+    "cpq": "",
+    "mrp": "340/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block20.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 352.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "R-0112",
+    "product_name": "Serving Bowls",
+    "size": "8.25\" (21 cm) 40.6 oz",
+    "cpq": "",
+    "mrp": "289/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block21.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 352.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "R-0111",
+    "product_name": "Serving Bowls",
+    "size": "7.5\" (19 cm) 30.4 oz",
+    "cpq": "",
+    "mrp": "230/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block22.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 352.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "R-0110",
+    "product_name": "Serving Bowls",
+    "size": "6\" (15 cm) 14.2 oz",
+    "cpq": "",
+    "mrp": "115/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block23.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.589,
+      "y": 352.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "G-2409",
+    "product_name": "Oval Platters",
+    "size": "13.75\" (35 cm)",
+    "cpq": "",
+    "mrp": "406/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block24.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.842,
+      "y": 331.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "G-2408",
+    "product_name": "Oval Platters",
+    "size": "13\" (33 cm)",
+    "cpq": "",
+    "mrp": "360/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block25.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.842,
+      "y": 331.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "G-2407",
+    "product_name": "Oval Platters",
+    "size": "11\" (28 cm)",
+    "cpq": "",
+    "mrp": "240/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block26.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.842,
+      "y": 331.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "G-2406",
+    "product_name": "Oval Platters",
+    "size": "9\" (23 cm)",
+    "cpq": "",
+    "mrp": "177/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block27.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.842,
+      "y": 331.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "S-2661",
+    "product_name": "Oval Platters",
+    "size": "7.5\" (19 cm)",
+    "cpq": "",
+    "mrp": "126/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block28.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.842,
+      "y": 331.0,
+      "w": 0.138,
+      "h": 0.138
+    }
+  },
+  {
+    "sku": "C-2141A",
+    "product_name": "Utility / Snack Plates",
+    "size": "6.7\" (17 cm)",
+    "cpq": "",
+    "mrp": "148/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block29.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.119,
+      "y": 551.0,
+      "w": 0.122,
+      "h": 0.122
+    }
+  },
+  {
+    "sku": "C-2140",
+    "product_name": "Utility / Snack Plates",
+    "size": "5.9\" (15 cm)",
+    "cpq": "",
+    "mrp": "102/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block30.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.119,
+      "y": 551.0,
+      "w": 0.122,
+      "h": 0.122
+    }
+  },
+  {
+    "sku": "C-2139",
+    "product_name": "Utility / Snack Plates",
+    "size": "5.1\" (13 cm)",
+    "cpq": "",
+    "mrp": "75/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block31.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.119,
+      "y": 551.0,
+      "w": 0.122,
+      "h": 0.122
+    }
+  },
+  {
+    "sku": "C-2140",
+    "product_name": "Straight Soup Bowl & Liner",
+    "size": "4.3\" (11 cm)",
+    "cpq": "",
+    "mrp": "86/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block32.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.408,
+      "y": 556.0,
+      "w": 0.12,
+      "h": 0.12
+    }
+  },
+  {
+    "sku": "H-2205",
+    "product_name": "Straight Soup Bowl & Liner",
+    "size": "",
+    "cpq": "",
+    "mrp": "",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block33.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.408,
+      "y": 556.0,
+      "w": 0.12,
+      "h": 0.12
+    }
+  },
+  {
+    "sku": "R-0121",
+    "product_name": "Straight Soup Bowl & Liner",
+    "size": "6\" (15 cm)",
+    "cpq": "",
+    "mrp": "",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block34.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.408,
+      "y": 556.0,
+      "w": 0.12,
+      "h": 0.12
+    }
+  },
+  {
+    "sku": "H-2314",
+    "product_name": "Rewa Soup Bowl & Liner",
+    "size": "4.5\" (11.5 cm)",
+    "cpq": "",
+    "mrp": "131/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block35.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.655,
+      "y": 556.0,
+      "w": 0.116,
+      "h": 0.116
+    }
+  },
+  {
+    "sku": "H-2315",
+    "product_name": "Rewa Soup Bowl & Liner",
+    "size": "5.75\" (14.5 cm)",
+    "cpq": "",
+    "mrp": "97/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block36.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.655,
+      "y": 556.0,
+      "w": 0.116,
+      "h": 0.116
+    }
+  },
+  {
+    "sku": "R-0123",
+    "product_name": "Stylo Soup Spoon",
+    "size": "5.3\" (13.5 cm)",
+    "cpq": "",
+    "mrp": "46/-",
+    "page_number": 7,
+    "image_path": "smartbin/products/images/page07_block37.png",
+    "image_verified": false,
+    "collection": "Round",
+    "bbox": {
+      "x": 0.865,
+      "y": 556.0,
+      "w": 0.088,
+      "h": 0.088
+    }
+  },
+  {
+    "sku": "U-0201, U-0202, U-0203, U-0204",
+    "product_name": "Plates",
+    "size": "Buffet 12.6\" (32 cm), Dinner 10.6\" (27 cm), Medium 9\" (23 cm), Small 7.25\" (18.5 cm)",
+    "cpq": "",
+    "mrp": "312/-, 260/-, 218/-, 154/-",
+    "page_number": 8,
+    "image_path": "smartbin/products/images/page08_block01.png",
+    "image_verified": false,
+    "collection": "Urmi",
+    "bbox": {
+      "x": 0.655,
+      "y": 85.0,
+      "w": 0.284,
+      "h": 0.211
+    }
+  },
+  {
+    "sku": "U-0209, S-2654, S-2653",
+    "product_name": "Serving Bowls",
+    "size": "With Lid 8.25\" (21 cm), Without Lid 8\" (20.3 cm), Without Lid 6\" (15 cm)",
+    "cpq": "",
+    "mrp": "540/-, 322/-, 172/-",
+    "page_number": 8,
+    "image_path": "smartbin/products/images/page08_block02.png",
+    "image_verified": false,
+    "collection": "Urmi",
+    "bbox": {
+      "x": 678,
+      "y": 353,
+      "w": 255,
+      "h": 126
+    }
+  },
+  {
+    "sku": "U-0207, U-0206, U-0205",
+    "product_name": "Bowls",
+    "size": "Soup 4.5\" (11.5 cm), Veg 4.2\" (10.5 cm), Katori 3.75\" (9.5 cm)",
+    "cpq": "",
+    "mrp": "109/-, 97/-, 86/-",
+    "page_number": 8,
+    "image_path": "smartbin/products/images/page08_block03.png",
+    "image_verified": false,
+    "collection": "Urmi",
+    "bbox": {
+      "x": 709,
+      "y": 523,
+      "w": 221,
+      "h": 72
+    }
+  },
+  {
+    "sku": "UP-2027, UP-2028, UP-2029, UP-2043, UP-2030, UP-2031, UP-2040",
+    "product_name": "Plates",
+    "size": "Buffet 12.6\" (32 cm), Buffet 11.75\" (30 cm), Dinner 10.6\" (27 cm), Dinner 10\" (25 cm), Medium 9\" (23 cm), Salad 8.25\" (21cm), Small 7.25\" (18.5 cm)",
+    "cpq": "",
+    "mrp": "425/-, 395/-, 345/-, 312/-, 262/-, 223/-, 206/-",
+    "page_number": 8,
+    "image_path": "smartbin/products/images/page08_block04.png",
+    "image_verified": false,
+    "collection": "Urmi Plus",
+    "bbox": {
+      "x": 86,
+      "y": 692,
+      "w": 283,
+      "h": 229
+    }
+  },
+  {
+    "sku": "UP-2044, UP-2039, UP-2038, UP-2037, UP-2036",
+    "product_name": "Platters",
+    "size": "16.5 x 11.4\", 14.5 x 10\", 13.75 x 9.45\", 13 x 9\", 12 x 8\"",
+    "cpq": "",
+    "mrp": "642/-, 470/-, 425/-, 380/-, 301/-",
+    "page_number": 8,
+    "image_path": "smartbin/products/images/page08_block05.png",
+    "image_verified": false,
+    "collection": "Urmi Plus",
+    "bbox": {
+      "x": 384,
+      "y": 718,
+      "w": 285,
+      "h": 178
+    }
+  },
+  {
+    "sku": "UP-2034, UP-2033",
+    "product_name": "Bowl with Liner",
+    "size": "Liner 8.25\" (21 cm), Bowl 6.25\" (16 cm)",
+    "cpq": "",
+    "mrp": "234/-, 155/-",
+    "page_number": 8,
+    "image_path": "smartbin/products/images/page08_block06.png",
+    "image_verified": false,
+    "collection": "Urmi Plus",
+    "bbox": {
+      "x": 699,
+      "y": 757,
+      "w": 234,
+      "h": 110
+    }
+  },
+  {
+    "sku": "C-2201, C-2200, C-2199, C-2198",
+    "product_name": "French Platters",
+    "size": "8.75\" (22.5 cm), 7.75\" (19.5 cm), 6.75\" (17.0 cm), 5.5\" (14.0 cm)",
+    "cpq": "",
+    "mrp": "₹ 225/-, ₹ 177/-, ₹ 131/-, ₹ 97/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block01.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 0.645,
+      "y": 105,
+      "w": 0.28,
+      "h": 0.21
+    }
+  },
+  {
+    "sku": "C-2119, C-2120",
+    "product_name": "Chip & Dip",
+    "size": "11.75\" X 9\" (30 x 23 cm), 10\" X 7.75\" (25.5 x 19.5 cm)",
+    "cpq": "",
+    "mrp": "₹ 275/-, ₹ 212/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block02.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 665,
+      "y": 380,
+      "w": 255,
+      "h": 150
+    }
+  },
+  {
+    "sku": "R-0101, R-0102, S-2831, R-0103, R-0104, S-2830",
+    "product_name": "Plates",
+    "size": "Buffet 12.5\" (32 cm), Dinner 11\" (28 cm), Dinner 10\" (25 cm), Medium 9\" (23 cm), Small 7.5\" (19 cm), Dessert 6.3\" (16 cm)",
+    "cpq": "",
+    "mrp": "₹ 284/-, ₹ 238/-, ₹ 227/-, ₹ 199/-, ₹ 143/-, ₹ 109/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block03.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 125,
+      "y": 540,
+      "w": 355,
+      "h": 175
+    }
+  },
+  {
+    "sku": "S-3229, R-0108, R-0107, R-0106, R-0105, S-2513",
+    "product_name": "Bowls",
+    "size": "Soup 6\" (15.2 cm), Soup 4.5\" (11.5 cm), Veg 4.2\" (10.5 cm), Katori 3.7\" (9.5 cm), Mini 3.2\" (8.0 cm), Chutney 2.75\" (7.0 cm)",
+    "cpq": "27 oz (800 ml), 10.1 oz (300 ml), 8.1 oz (240 ml), 6.1 oz (180 ml), 4.1 oz (120 ml), 3.1 oz (90 ml)",
+    "mrp": "₹ 150/-, ₹ 98/-, ₹ 87/-, ₹ 75/-, ₹ 58/-, ₹ 39/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block04.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 675,
+      "y": 555,
+      "w": 235,
+      "h": 135
+    }
+  },
+  {
+    "sku": "R-0116, R-0112, R-0111, R-0110",
+    "product_name": "Serving Bowls",
+    "size": "9.75\" (25 cm), 8.25\" (21 cm), 7.5\" (19 cm), 6\" (15 cm)",
+    "cpq": "64.2 oz (1.9 L), 40.6 oz (1.2 L), 30.4 oz (900 ml), 14.2 oz (420 ml)",
+    "mrp": "₹ 340/-, ₹ 289/-, ₹ 230/-, ₹ 115/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block05.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 135,
+      "y": 795,
+      "w": 255,
+      "h": 130
+    }
+  },
+  {
+    "sku": "S-3117, G-2405, R-0120, S-2957, S-2863",
+    "product_name": "Rim Soup Plates",
+    "size": "11\" (28 cm), 10\" (25 cm), 9\" (23 cm), 7.75\" (19.7 cm), 6.5\" (16 cm)",
+    "cpq": "",
+    "mrp": "₹ 285/-, ₹ 230/-, ₹ 207/-, ₹ 138/-, ₹ 110/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block06.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 405,
+      "y": 800,
+      "w": 230,
+      "h": 125
+    }
+  },
+  {
+    "sku": "T-1101, T-1102, T-1103, T-1104, T-1105, T-1106",
+    "product_name": "Stylo Trays",
+    "size": "21.25 x 14.5\" (54 x 37 cm), 18.2 x 12.5\" (46 x 32 cm), 15 x 10.7\" (38 x 27 cm), 12.2 x 9\" (31 x 23 cm), 9 x 6.7\" (23 x 17 cm), 8 x 5.5\" (20 x 14 cm)",
+    "cpq": "",
+    "mrp": "₹ 979/-, ₹ 682/-, ₹ 495/-, ₹ 355/-, ₹ 225/-, ₹ 127/-",
+    "page_number": 9,
+    "image_path": "smartbin/products/images/page09_block07.png",
+    "image_verified": false,
+    "collection": "Pearl",
+    "bbox": {
+      "x": 675,
+      "y": 745,
+      "w": 235,
+      "h": 185
+    }
+  },
+  {
+    "sku": "S-0401, S-0402, S-0403",
+    "product_name": "Plates",
+    "size": "Buffet 12.75\" (32.5 cm), Dinner 11\" (28 cm), Small 7.5\" (19 cm)",
+    "cpq": "",
+    "mrp": "₹ 318/-, ₹ 272/-, ₹ 172/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block01.png",
+    "image_verified": false,
+    "collection": "Square Round",
+    "bbox": {
+      "x": 0.125,
+      "y": 0.1,
+      "w": 0.235,
+      "h": 0.17
+    }
+  },
+  {
+    "sku": "S-0409, S-0408",
+    "product_name": "Serving Bowls",
+    "size": "8\" (20.5 cm) 54.1 oz (1.6 L), 7.5\" (19 cm) 44 oz (1.3 L)",
+    "cpq": "",
+    "mrp": "₹ 340/-, ₹ 259/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block02.png",
+    "image_verified": false,
+    "collection": "Square Round",
+    "bbox": {
+      "x": 0.405,
+      "y": 0.1,
+      "w": 0.235,
+      "h": 0.17
+    }
+  },
+  {
+    "sku": "S-0407, S-0406, S-0405",
+    "product_name": "Bowls",
+    "size": "Soup 4.5\"(11.5cm) 11.1 oz(330ml), Veg 4\"(10.0cm) 8.1 oz(240ml), Katori 3.75\"(9.5cm) 6.4 oz(190ml)",
+    "cpq": "",
+    "mrp": "₹ 121/-, ₹ 104/-, ₹ 92/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block03.png",
+    "image_verified": false,
+    "collection": "Square Round",
+    "bbox": {
+      "x": 0.675,
+      "y": 0.1,
+      "w": 0.235,
+      "h": 0.17
+    }
+  },
+  {
+    "sku": "S-0404",
+    "product_name": "Rim Soup Plate",
+    "size": "9\" (23 cm)",
+    "cpq": "",
+    "mrp": "₹ 230/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block04.png",
+    "image_verified": false,
+    "collection": "Square Round",
+    "bbox": {
+      "x": 0.13,
+      "y": 0.36,
+      "w": 0.22,
+      "h": 0.14
+    }
+  },
+  {
+    "sku": "S-0416, S-0415",
+    "product_name": "Snack Plates",
+    "size": "6.8\" (17.0 cm), 5.85\" (15.0 cm)",
+    "cpq": "",
+    "mrp": "₹ 155/-, ₹ 115/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block05.png",
+    "image_verified": false,
+    "collection": "Square Round",
+    "bbox": {
+      "x": 0.38,
+      "y": 0.37,
+      "w": 0.26,
+      "h": 0.12
+    }
+  },
+  {
+    "sku": "Q-0301, Q-0302, Q-0303",
+    "product_name": "Plates",
+    "size": "Buffet 12.6\" (32 cm), Dinner 10.5\" (26.7 cm), Small 7.25\" (18.4 cm)",
+    "cpq": "",
+    "mrp": "₹ 312/-, ₹ 261/-, ₹ 154/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block06.png",
+    "image_verified": false,
+    "collection": "Square",
+    "bbox": {
+      "x": 0.13,
+      "y": 550,
+      "w": 0.22,
+      "h": 0.17
+    }
+  },
+  {
+    "sku": "Q-0312",
+    "product_name": "Serving Platter",
+    "size": "13\" (33 cm)",
+    "cpq": "",
+    "mrp": "₹ 344/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block07.png",
+    "image_verified": false,
+    "collection": "Square",
+    "bbox": {
+      "x": 0.41,
+      "y": 0.55,
+      "w": 0.21,
+      "h": 0.17
+    }
+  },
+  {
+    "sku": "Q-0309, Q-0307, Q-0306, Q-0305, Q-0304",
+    "product_name": "Bowls",
+    "size": "Ser 9.8\", Ser 8.0\", Soup 4.2\", Veg 3.75\", Katori 3.6\"",
+    "cpq": "",
+    "mrp": "₹ 724/-, ₹ 540/-, ₹ 109/-, ₹ 97/-, ₹ 86/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block08.png",
+    "image_verified": false,
+    "collection": "Square",
+    "bbox": {
+      "x": 0.68,
+      "y": 0.55,
+      "w": 0.21,
+      "h": 0.17
+    }
+  },
+  {
+    "sku": "H-2257, H-2258",
+    "product_name": "Square Platters",
+    "size": "15\" (38 cm), 13\" (33 cm)",
+    "cpq": "",
+    "mrp": "₹ 2,976/-, ₹ 2,245/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block09.png",
+    "image_verified": false,
+    "collection": "Mexican Corner",
+    "bbox": {
+      "x": 0.12,
+      "y": 0.77,
+      "w": 0.23,
+      "h": 0.16
+    }
+  },
+  {
+    "sku": "H-2263, H-2262",
+    "product_name": "Oval Platters",
+    "size": "16\" (40.5 cm), 14\" (35.5 cm)",
+    "cpq": "",
+    "mrp": "₹ 1,762/-, ₹ 1,199/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block10.png",
+    "image_verified": false,
+    "collection": "Mexican Corner",
+    "bbox": {
+      "x": 0.38,
+      "y": 0.77,
+      "w": 0.26,
+      "h": 0.16
+    }
+  },
+  {
+    "sku": "H-2259, H-2260, H-2261",
+    "product_name": "Round Bowls",
+    "size": "14.5\" (37 cm), 12.5\" (31.5 cm), 10.5\" (26.5 cm)",
+    "cpq": "",
+    "mrp": "₹ 2,278/-, ₹ 1,671/-, ₹ 1,305/-",
+    "page_number": 10,
+    "image_path": "smartbin/products/images/page10_block11.png",
+    "image_verified": false,
+    "collection": "Mexican Corner",
+    "bbox": {
+      "x": 0.67,
+      "y": 0.77,
+      "w": 0.26,
+      "h": 0.16
+    }
+  }
+]
